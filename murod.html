@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OXFORD BERUNIY | Bilim sari yangi qadam</title>
+<style>
+:root{--ink:#17213b;--muted:#69748c;--blue:#3157d5;--violet:#7864e8;--cream:#f7f8fc;--line:#e8ebf3;--gold:#f1bd62}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:system-ui,-apple-system,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6;padding-bottom:76px}a{text-decoration:none;color:inherit}button,input{font:inherit}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:#ffffffed;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:19px;font-weight:900;color:#1d2b58}.brand small{display:block;font-size:9px;letter-spacing:2px;color:#8290ad}nav{display:flex;gap:22px;font-size:13px;font-weight:750;color:#59647d}.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:12px;padding:12px 18px;font-weight:800;cursor:pointer;transition:.2s}.primary{background:linear-gradient(120deg,var(--blue),var(--violet));color:#fff}.primary:hover{opacity:.92}.secondary{border:1px solid #ffffff80;color:#fff;background:#ffffff12}
+.hero{padding:84px 0;background:linear-gradient(115deg,#172653,#263f9c 56%,#6b5cce);color:#fff}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}h1{font-size:clamp(38px,5vw,64px);line-height:1.06;margin:16px 0}.hero h1 em{font-style:normal;color:#f7cd82}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}.hero-note{border:1px solid #ffffff35;background:#ffffff12;padding:28px;border-radius:24px}.hero-note .number{font-size:50px;font-weight:900;color:var(--gold)}
+section{padding:76px 0}.heading{text-align:center;max-width:700px;margin:0 auto 36px}h2{font-size:clamp(28px,3.5vw,42px);color:#1c2b55;margin:0}
+.course-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.course{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column}.course p{color:var(--muted);font-size:13px;flex:1}.course-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.course-actions button{flex:1;min-width:110px;border:0;border-radius:11px;padding:11px 10px;font-size:13px;font-weight:800;cursor:pointer;text-align:center;background:#f0f3ff;color:var(--blue)}.course-actions button:hover{background:var(--blue);color:#fff}
+.results{background:#f3f5fc}.result-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.result-slot{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}.result-img-wrap{position:relative;height:240px;background:#eef1ff;display:flex;align-items:center;justify-content:center}.result-img-wrap img{width:100%;height:100%;object-fit:cover;display:block}.result-img-wrap.missing::after{content:attr(data-file);padding:12px;font-size:12px;font-weight:800;color:#69748c;text-align:center}.result-caption{padding:12px 13px;font-size:13px;line-height:1.4;border-top:1px solid var(--line)}.result-caption strong{display:block;color:#1d2b58;font-size:13.5px}.result-caption span{color:var(--muted);font-size:12px}
+.contact{background:linear-gradient(120deg,#172653,#2c469f);color:#fff}.contact .heading h2{color:#fff}.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.contact-card{border:1px solid #ffffff30;background:#ffffff10;border-radius:17px;padding:22px}.contact-card a{color:#ffda9a}
+footer{background:#111c3d;color:#aeb9d8;padding:22px 0;font-size:12px}
+.mobile-call-bar{display:none}
+.modal-backdrop{display:none;position:fixed;inset:0;z-index:50;background:#101936b8;padding:18px;align-items:center;justify-content:center}.modal-backdrop.show{display:flex}.modal{width:min(460px,100%);background:#fff;border-radius:22px;padding:26px;position:relative}.close{position:absolute;right:16px;top:14px;border:0;border-radius:10px;background:#f0f2f8;width:34px;height:34px;font-size:20px;cursor:pointer}.field{margin:12px 0}.field input{width:100%;padding:12px;border:1px solid #dfe4ef;border-radius:11px}.modal-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.modal-actions button{flex:1;min-width:140px}
+@media(max-width:900px){.course-grid{grid-template-columns:repeat(2,1fr)}.result-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:680px){.hero-grid,.contact-grid{grid-template-columns:1fr}.course-grid,.result-grid{grid-template-columns:repeat(2,1fr)}nav{display:none}.mobile-call-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 14px;background:#ffffffeb;border-top:1px solid var(--line)}.mobile-call-bar a{width:100%;padding:13px;border-radius:12px;background:linear-gradient(120deg,var(--blue),var(--violet));color:#fff;font-weight:850;text-align:center}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home">OXFORD BERUNIY<small>INNOVATSION O‘QUV MARKAZI</small></a>
+  <nav><a href="#home">Bosh sahifa</a><a href="#courses">Kurslar</a><a href="#results">Natijalar</a><a href="#contact">Aloqa</a></nav>
+  <a class="btn primary" href="#courses">Kurs tanlash</a>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div><h1>Kelajagingizni <em>bilim bilan</em> yarating.</h1><p>OXFORD BERUNIY — zamonaviy yondashuv va puxta bilim markazi.</p>
+  <div class="hero-actions"><a class="btn primary" href="#courses">Kurslarni ko‘rish</a><a class="btn secondary" href="tel:+998975059500">Bizga qo‘ng‘iroq qiling</a></div></div>
+  <div class="hero-note"><div class="number">16</div><h3>Tasdiqlangan natijalar</h3><p>B2 sertifikatlar, davlat granti va to‘lov-kontrakt natijalari.</p></div>
+</div></section>
+
+<section id="courses"><div class="wrap"><div class="heading"><h2>O‘zingizga mos kursni tanlang</h2></div><div class="course-grid">
+  <article class="course"><h3>Ingliz tili</h3><p>Grammatika, lug‘at boyligi va erkin muloqot ko‘nikmalari.</p><div class="course-actions"><button onclick="openEnroll('Ingliz tili')">Kursga yozilish →</button></div></article>
+  <article class="course"><h3>Rus tili</h3><p>Rus tilida tushunish, yozish va so‘zlashuv mashg‘ulotlari.</p><div class="course-actions"><button onclick="openEnroll('Rus tili')">Kursga yozilish →</button></div></article>
+  <article class="course"><h3>Matematika</h3><p>Mantiqiy fikrlash, formulalar va masalalar yechimi.</p><div class="course-actions"><button onclick="openEnroll('Matematika')">Kursga yozilish →</button></div></article>
+  <article class="course"><h3>Kimyo</h3><p>Kimyoviy tushunchalar, reaksiyalar va masalalar.</p><div class="course-actions"><button onclick="openEnroll('Kimyo')">Kursga yozilish →</button></div></article>
+  <article class="course"><h3>Biologiya</h3><p>Tirik organizmlar va biologik jarayonlarni o‘rganish.</p><div class="course-actions"><button onclick="openEnroll('Biologiya')">Kursga yozilish →</button></div></article>
+  <article class="course"><h3>Dasturlash</h3><p>Kompyuter savodxonligi va dasturlash asoslari.</p><div class="course-actions"><button onclick="openEnroll('Dasturlash')">Kursga yozilish →</button></div></article>
+  <article class="course"><h3>Mental arifmetika</h3><p>Hisoblash, diqqat va fikrlash qobiliyatlarini rivojlantirish.</p><div class="course-actions"><button onclick="openEnroll('Mental arifmetika')">Kursga yozilish →</button></div></article>
+  <article class="course"><h3>Maktabga tayyorlash</h3><p>Maktabga tayyorgarlik uchun boshlang‘ich bilimlar.</p><div class="course-actions"><button onclick="openEnroll('Maktabga tayyorlash')">Kursga yozilish →</button></div></article>
+  <article class="course"><h3>Tarix</h3><p>Tarixiy voqealar, davrlar va tahliliy bilimlar.</p><div class="course-actions"><button onclick="openEnroll('Tarix')">Kursga yozilish →</button></div></article>
+  <article class="course"><h3>Koreys tili</h3><p>Koreys tili alifbosi, grammatika va muloqot.</p><div class="course-actions"><button onclick="openEnroll('Koreys tili')">Kursga yozilish →</button></div></article>
+</div></div></section>
+
+<section class="results" id="results"><div class="wrap"><div class="heading"><h2>OXFORD BERUNIY markazi natijalari</h2></div>
+<div class="result-grid" id="resultGrid"></div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap"><div class="heading"><h2>Savollaringiz bormi?</h2></div><div class="contact-grid">
+  <div class="contact-card"><strong>Xalqlar Do‘stligi, 4-uy</strong></div>
+  <div class="contact-card"><strong><a href="tel:+998975059500">+998 97 505 95 00</a></strong></div>
+  <div class="contact-card"><strong>Qo‘ng‘iroq qiling yoki ariza qoldiring</strong></div>
+</div></div></section>
+</main>
+
+<footer><div class="wrap">© <span id="year"></span> OXFORD BERUNIY · +998 97 505 95 00</div></footer>
+<div class="mobile-call-bar"><a href="tel:+998975059500">Qo‘ng‘iroq qilish (+998 97 505 95 00)</a></div>
+
+<div class="modal-backdrop" id="enrollModal" onclick="if(event.target===this)closeEnroll()"><div class="modal">
+  <button class="close" onclick="closeEnroll()">×</button><h3>Kursga yozilish</h3>
+  <form id="enrollForm">
+    <div class="field"><input id="studentName" type="text" placeholder="Ism va familiyangiz" required></div>
+    <div class="field"><input id="studentPhone" type="tel" placeholder="+998 90 123 45 67" required></div>
+    <div class="field"><strong id="selectedCourse">Kurs nomi</strong></div>
+    <div class="modal-actions">
+      <button class="btn primary" type="submit">Telegram orqali yuborish ↗</button>
+    </div>
+  </form>
+</div></div>
+
+<script>
+const RESULTS = [
+  { file: 'b1.jpg', title: 'Matkarimov Farrux', desc: 'Ingliz tili — B2 sertifikat (57 ball)' },
+  { file: 'b2.jpg', title: 'Karimbayeva Alina', desc: 'Ingliz tili — B2 sertifikat (56 ball)' },
+  { file: 'b3.jpg', title: 'Otaboyev Izzatillo', desc: 'Ingliz tili — B2 sertifikat (57 ball)' },
+  { file: 'b4.jpg', title: 'Ollaberganova Farida', desc: 'Ingliz tili — B2 sertifikat (51 ball)' },
+  { file: 'b5.jpg', title: 'Reyimbayeva Mahliyo', desc: 'Ingliz tili — B2 sertifikat (57 ball)' },
+  { file: 'b6.jpg', title: 'Reyimboyeva Marvarid', desc: 'Ingliz tili — B2 sertifikat (51 ball)' },
+  { file: 's1.jpg', title: 'To‘xtaboyev Jasurbek', desc: 'Davlat granti — 151.00 ball' },
+  { file: 's2.jpg', title: 'Nuraddinova Lolaxon', desc: 'Davlat granti — 173.10 ball' },
+  { file: 's3.jpg', title: 'Matkarimov Mehrob', desc: 'To‘lov-kontrakt — 96.60 ball' },
+  { file: 's4.jpg', title: 'Boltaboyeva Durdona', desc: 'To‘lov-kontrakt — 168.50 ball' },
+  { file: 's5.jpg', title: 'Sheripova Farangiz', desc: 'To‘lov-kontrakt — 146.30 ball' },
+  { file: 's6.jpg', title: 'Rajapboyeva Zebo', desc: 'To‘lov-kontrakt — 144.90 ball' },
+  { file: 's7.jpg', title: 'Alimbayeva Nilufar', desc: 'To‘lov-kontrakt — 91.30 ball' },
+  { file: 's8.jpg', title: 'Soburov Jurabek', desc: 'To‘lov-kontrakt — 70.80 ball' },
+  { file: 's9.jpg', title: 'Djalgasova Roza', desc: 'To‘lov-kontrakt — 179.20 ball' },
+  { file: 's10.jpg', title: 'Reyimboyev Jahongir', desc: 'To‘lov-kontrakt — 99.80 ball' }
+];
+
+const grid = document.getElementById('resultGrid');
+RESULTS.forEach(item => {
+  const slot = document.createElement('article');
+  slot.className = 'result-slot';
+
+  const imgWrap = document.createElement('div');
+  imgWrap.className = 'result-img-wrap';
+  imgWrap.dataset.file = item.file;
+
+  const img = document.createElement('img');
+  img.loading = 'lazy';
+  img.alt = item.title + ' — ' + item.desc;
+  img.onerror = () => { imgWrap.classList.add('missing'); img.remove(); };
+  img.src = item.file;
+
+  const cap = document.createElement('div');
+  cap.className = 'result-caption';
+  cap.innerHTML = `<strong>${item.title}</strong><span>${item.desc}</span>`;
+
+  imgWrap.appendChild(img);
+  slot.appendChild(imgWrap);
+  slot.appendChild(cap);
+  grid.appendChild(slot);
+});
+
+const modal = document.getElementById('enrollModal');
+let chosenCourse = '';
+function openEnroll(c){
+  chosenCourse = c;
+  document.getElementById('selectedCourse').textContent = c;
+  modal.classList.add('show');
+}
+function closeEnroll(){ modal.classList.remove('show'); }
+
+document.getElementById('enrollForm').addEventListener('submit', e => {
+  e.preventDefault();
+  const n = document.getElementById('studentName').value.trim();
+  const p = document.getElementById('studentPhone').value.trim();
+  const msg = `Assalomu alaykum! OXFORD BERUNIY kursiga yozilmoqchiman.\nIsm: ${n}\nTelefon: ${p}\nKurs: ${chosenCourse}`;
+  window.open('https://t.me/share/url?url=' + encodeURIComponent('https://t.me/') + '&text=' + encodeURIComponent(msg), '_blank', 'noopener,noreferrer');
+});
+
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body></html>
+```[cite: 2, 3, 4, 5, 6, 7, 8, 9, 10, 14, 15, 17, 18, 19, 20, 21]
